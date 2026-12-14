@@ -29,7 +29,7 @@ Manual testing documentation for the **Karnataka Paravar Welfare Association (KP
 | [`KPWA_Test_Scenarios.xlsx`](KPWA_Test_Scenarios.xlsx) | 126 test scenarios by module and type, with a summary sheet |
 | [`KPWA_Bug_Report.xlsx`](KPWA_Bug_Report.xlsx) | 69 reported items with steps, expected / actual result, severity, status and a summary chart |
 | [`KPWA_Test_Closure_Report.pdf`](KPWA_Test_Closure_Report.pdf) | Scope, results, key findings, recommendations and exit criteria |
-| `screenshots/` | Evidence screenshots referenced in the bug report |
+| `screenshots/` | Coming Soon |
 
 ## Modules covered
 
