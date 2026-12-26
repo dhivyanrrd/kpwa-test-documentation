@@ -1,3 +1,5 @@
+> **Project moved** · [Open the current KPWA manual testing repository](https://github.com/dhivyanrrd/kpwa-manual-testing). The new register includes UI-02, UI-03 and UI-06. This repository preserves the earlier 69 findings.
+
 # KPWA – Test Documentation
 
 Manual testing documentation for the **Karnataka Paravar Welfare Association (KPWA) community web portal**, tested in a local environment before launch.
